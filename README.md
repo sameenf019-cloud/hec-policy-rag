@@ -11,6 +11,13 @@ A question-answering system over official HEC (Higher Education Commission, Paki
 - **Policy filter**: search all policies or only the ones you select.
 - **PDF upload**: add a new policy PDF from the UI; it is chunked and indexed immediately.
 - **Chat UI**: React interface with a policies sidebar, chat window, cited-sources panel, verdict badges and an "audit details" view.
+## Screenshots
+
+![Chat screen with policy filter](screenshots/chat-empty.png)
+
+![Answer with exact citations and sources panel](screenshots/chat-answer.png)
+
+![Compliance verdict for a personal scenario](screenshots/chat-verdict.png)
 
 ## How it works
 
